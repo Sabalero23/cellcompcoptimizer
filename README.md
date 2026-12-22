@@ -4,7 +4,7 @@
 
 Suite de diagnóstico, auditoría y mantenimiento para Windows 10 y 11 (x64), pensada para el servicio técnico. Muestra el estado real del equipo con la fuente de cada dato, y todo cambio pasa por vista previa, consentimiento, respaldo, verificación y reversión.
 
-![Panel de CELLCOM PC OPTIMIZER](docs/capturas/panel.png)
+![Panel de CELLCOM PC OPTIMIZER](/docs/capturas/panel.png)
 
 > **Principios:** el diagnóstico es de solo lectura · ningún número es estimado · sin dato confiable se muestra «No disponible» · nunca desactiva Defender, el firewall, Windows Update ni la recuperación · no toca documentos, fotos, descargas ni datos de navegación · sin telemetría.
 
