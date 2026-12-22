@@ -58,15 +58,15 @@ Tomadas en un HP Pavilion dv5 con Windows 10 22H2, con la app abierta como admin
 | | |
 |---|---|
 | **Inventario**: programas, apps, drivers y runtimes con firma digital y origen. | **Servicios**: los de Windows quedan protegidos; los de terceros se ajustan con vista previa. |
-| ![Inventario](docs/capturas/inventario.png) | ![Servicios](docs/capturas/servicios.png) |
+| ![Inventario](/docs/capturas/inventario.PNG) | ![Servicios](/docs/capturas/servicios.PNG) |
 | **Arranque y tareas**: qué abre al iniciar sesión, con su editor y ámbito. | **Rendimiento**: mediciones reales y recomendaciones con evidencia. |
-| ![Arranque y tareas](docs/capturas/arranque-y-tareas.png) | ![Rendimiento](docs/capturas/rendimiento.png) |
+| ![Arranque y tareas](/docs/capturas/arranque-y-tareas.PNG) | ![Rendimiento](/docs/capturas/rendimiento.PNG) |
 | **Limpieza**: solo ubicaciones documentadas; nada se borra directo, va a la cuarentena. | **Desinstalar**: con el desinstalador oficial y detección de restos. |
-| ![Limpieza](docs/capturas/limpieza.png) | ![Desinstalar](docs/capturas/desinstalar.png) |
+| ![Limpieza](/docs/capturas/limpieza.PNG) | ![Desinstalar](/docs/capturas/desinstalar.PNG) |
 | **Seguridad**: estado de las protecciones, con la fuente de cada dato. | **Reparación**: DISM, SFC y CHKDSK con progreso y resultado explicado. |
-| ![Seguridad](docs/capturas/seguridad.png) | ![Reparación](docs/capturas/reparacion.png) |
+| ![Seguridad](/docs/capturas/seguridad.PNG) | ![Reparación](/docs/capturas/reparacion.PNG) |
 | **Informes**: PDF, HTML, CSV o JSON para el cliente o el taller. | **Historial**: todo lo que hizo la app, con fecha, usuario y resultado. |
-| ![Informes](docs/capturas/informes.png) | ![Historial](docs/capturas/historial.png) |
+| ![Informes](/docs/capturas/informes.PNG) | ![Historial](/docs/capturas/historial.PNG) |
 
 ## Motor de Cambios Seguros
 Todo cambio sigue el mismo camino: análisis → simulación → vista previa exacta (riesgo y reversibilidad) → respaldo → consentimiento («Entiendo los cambios») → ejecución → verificación → auditoría → reversión si es posible. Solo se aceptan operaciones de una lista blanca, y cada una se vuelve a validar al ejecutarse. Cuando hace falta administrador, la misma app se relanza elevada solo para ese plan.
